@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Data", "Data\Data.csproj", "{2B937929-84EA-4E45-8894-7C34C00F91E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{3BFC2D9E-EE9A-4E76-9C21-91091B32A167}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UI", "UI\UI.csproj", "{B214A0EF-B732-4056-B8EE-55859DAB4141}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B937929-84EA-4E45-8894-7C34C00F91E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B937929-84EA-4E45-8894-7C34C00F91E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B937929-84EA-4E45-8894-7C34C00F91E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B937929-84EA-4E45-8894-7C34C00F91E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BFC2D9E-EE9A-4E76-9C21-91091B32A167}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BFC2D9E-EE9A-4E76-9C21-91091B32A167}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BFC2D9E-EE9A-4E76-9C21-91091B32A167}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BFC2D9E-EE9A-4E76-9C21-91091B32A167}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B214A0EF-B732-4056-B8EE-55859DAB4141}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B214A0EF-B732-4056-B8EE-55859DAB4141}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B214A0EF-B732-4056-B8EE-55859DAB4141}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B214A0EF-B732-4056-B8EE-55859DAB4141}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D5532A8A-D68F-4611-92E4-82D820F02FD3}
+	EndGlobalSection
+EndGlobal

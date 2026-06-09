@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CarData" xml:space="preserve">
+    <value>(1, 1, 'Toyota Camry', 'AA1001BB', 1)|(2, 1, 'Honda Civic', 'AA1002BB', 1)|(3, 3, 'Ford Focus', 'AA1003BB', 1)|(4, 4, 'Volkswagen Golf', 'AA1004BB', 1)|(5, 4, 'BMW 4 Series', 'AA1005BB', 2)|(6, 3, 'Audi A5', 'AA1006BB', 2)|(7, 7, 'Mazda MX-5', 'AA1007BB', 3)|(8, 8, 'Ford Mustang', 'AA1008BB', 3)|(9, 9, 'Subaru Outback', 'AA1009BB', 4)|(10, 9, 'Volvo V60', 'AA1010BB', 4)|(11, 11, 'Toyota RAV4', 'AA1011BB', 5)|(12, 12, 'Honda CR-V', 'AA1012BB', 5)|(13, 13, 'Nissan Qashqai', 'AA1013BB', 6)|(14, 14, 'Hyundai Tucson', 'AA1014BB', 6)|(15, 15, 'Ford F-150', 'AA1015BB', 7)|(16, 16, 'Toyota Hilux', 'AA1016BB', 7)|(17, 17, 'Mercedes-Benz Vito', 'AA1017BB', 8)|(18, 18, 'Volkswagen Transporter', 'AA1018BB', 8)|(19, 19, 'Chrysler Pacifica', 'AA1019BB', 9)|(20, 20, 'Renault Espace', 'AA1020BB', 9)|(21, 21, 'Chevrolet Malibu', 'AA1021BB', 0)|(22, 22, 'Kia Ceed', 'AA1022BB', 1)|(23, 23, 'Mercedes-Benz C-Class', 'AA1023BB', 2)|(24, 24, 'BMW Z4', 'AA1024BB', 3)|(25, 25, 'Skoda Octavia', 'AA1025BB', 4)|(26, 26, 'Jeep Grand Cherokee', 'AA1026BB', 5)|(27, 27, 'Mazda CX-5', 'AA1027BB', 6)|(28, 28, 'Chevrolet Silverado', 'AA1028BB', 7)|(29, 29, 'Ford Transit', 'AA1029BB', 8)|(30, 30, 'Toyota Sienna', 'AA1030BB', 9)</value>
+  </data>
+  <data name="CreateTableCar" xml:space="preserve">
+    <value>CREATE TABLE IF NOT EXISTS Car ( VanId INTEGER NOT NULL UNIQUE, ManufacturerId INTEGER NOT NULL, Model TEXT NOT NULL DEFAULT 'Empty', PlateNumber TEXT NOT NULL DEFAULT '000000', CarType INTEGER NOT NULL DEFAULT 0, CONSTRAINT PK_Car  PRIMARY KEY (VanId), CONSTRAINT FK_Car_Manufacturer FOREIGN KEY (ManufacturerId) REFERENCES Manufacturer(Id) ON DELETE CASCADE ON UPDATE NO ACTION);</value>
+  </data>
+  <data name="CreateTableManufacturer" xml:space="preserve">
+    <value>CREATE TABLE IF NOT EXISTS Manufacturer (Id INTEGER NOT NULL UNIQUE, Name TEXT NOT NULL DEFAULT 'Empty', Address TEXT NOT NULL DEFAULT 'Empty', IsAChildCompany INTEGER NOT NULL DEFAULT 0, CONSTRAINT PK_Manufacturer PRIMARY KEY (Id),  CONSTRAINT CK_Manufacturer_IsAChildCompany CHECK (IsAChildCompany IN (0, 1)));</value>
+  </data>
+  <data name="ManufacturerData" xml:space="preserve">
+    <value>(1, 'Toyota', 'Toyota City, Japan', 0)|(2, 'Honda', 'Tokyo, Japan', 0)|(3, 'Ford', 'Dearborn, USA', 0)|(4, 'Volkswagen', 'Wolfsburg, Germany', 0)|(5, 'BMW', 'Munich, Germany', 0)|(6, 'Audi', 'Ingolstadt, Germany', 1)|(7, 'Mazda', 'Hiroshima, Japan', 0)|(8, 'Ford', 'Dearborn, USA', 0)|(9, 'Subaru', 'Tokyo, Japan', 0)|(10, 'Volvo', 'Gothenburg, Sweden', 0)|(11, 'Toyota', 'Toyota City, Japan', 0)|(12, 'Honda', 'Tokyo, Japan', 0)|(13, 'Nissan', 'Yokohama, Japan', 0)|(14, 'Hyundai', 'Seoul, South Korea', 0)|(15, 'Ford', 'Dearborn, USA', 0)|(16, 'Toyota', 'Toyota City, Japan', 0)|(17, 'Mercedes-Benz', 'Stuttgart, Germany', 0)|(18, 'Volkswagen', 'Wolfsburg, Germany', 0)|(19, 'Chrysler', 'Auburn Hills, USA', 1)|(20, 'Renault', 'Boulogne-Billancourt, France', 0)|(21, 'Chevrolet', 'Detroit, USA', 1)|(22, 'Kia', 'Seoul, South Korea', 1)|(23, 'Mercedes-Benz', 'Stuttgart, Germany', 0)|(24, 'BMW', 'Munich, Germany', 0)|(25, 'Skoda', 'Mlada Boleslav, Czech Republic', 1)|(26, 'Jeep', 'Auburn Hills, USA', 1)|(27, 'Mazda', 'Hiroshima, Japan', 0)|(28, 'Chevrolet', 'Detroit, USA', 1)|(29, 'Ford', 'Dearborn, USA', 0)|(30, 'Toyota', 'Toyota City, Japan', 0)</value>
+  </data>
+</root>
