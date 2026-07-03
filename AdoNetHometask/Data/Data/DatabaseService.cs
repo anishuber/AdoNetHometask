@@ -62,7 +62,7 @@ public sealed class DatabaseService : IDisposable
         }
 
         object? result = await command.ExecuteScalarAsync();
-        return result is not null ? (T)result : throw new SqlScriptException($"SQL statement failed: {command}.");
+        return result is not null ? (T)result : throw new SqlScriptException($"SQL statement failed: {command.CommandText}.");
     }
 
     public async Task<int> ExecuteNonQuery(string commandText, Dictionary<string, object?>? parameters = null)

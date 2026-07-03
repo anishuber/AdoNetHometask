@@ -77,7 +77,7 @@ public class ManufacturerRepository : IManufacturerRepository
                 IsAChildCompany
             FROM Manufacturer
             """;
-        var dbService = new DatabaseService();
+        using var dbService = new DatabaseService();
 
         var result = await dbService.ExecuteReader
             (command, 
@@ -97,12 +97,14 @@ public class ManufacturerRepository : IManufacturerRepository
             FROM Manufacturer
             WHERE Id = @Id;
             """;
-        var dbService = new DatabaseService();
+        using var dbService = new DatabaseService();
 
         var result = await dbService.ExecuteReader(
             command, 
             GetEntityFromReader, 
-            new Dictionary<string, object?> { { "Id", id } });
+            new Dictionary<string, object?> { 
+                ["@Id"] = id, 
+            });
 
         return result.SingleOrDefault();
     }
@@ -132,13 +134,16 @@ public class ManufacturerRepository : IManufacturerRepository
             WHERE Id = @Id
             """;
 
-        var dbService = new DatabaseService();
+        using var dbService = new DatabaseService();
 
         int affectedRows = await dbService.ExecuteNonQuery(
             command,
             new Dictionary<string, object?>
             {
-                ["@Id"] = entity.Id
+                ["@Id"] = entity.Id,
+                ["@Name"] = entity.Name,
+                ["@Address"] = entity.Address,
+                ["@IsAChildCompany"] = entity.IsAChildCompany,
             }
         );
 

@@ -130,7 +130,7 @@ public class CarRepository : ICarRepository
             WHERE ManufacturerId = @ManufacturerId;
             """;
 
-        var dbService = new DatabaseService();
+        using var dbService = new DatabaseService();
 
         var result = await dbService.ExecuteReader(
             command, 
